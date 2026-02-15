@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of Copy of Erdoğan İnşaat ve Elektrik",
+  "description": "Erdoğan İnşaat ve Elektrik için personel günlük çalışma saatlerini, yevmiyelerini ve verilen avansları takip eden, yapay zeka destekli profesyonel yönetim uygulaması.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
